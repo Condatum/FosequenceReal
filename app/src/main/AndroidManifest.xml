@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Consequence: SMS -->
+    <uses-permission android:name="android.permission.SEND_SMS" />
+
+    <!-- Consequence: Audio at max volume -->
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+
+    <!-- Audio file picker (legacy) -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <!-- Audio file picker (Android 13+) -->
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AmparroProject"
+        tools:targetApi="31">
+
+        <!-- Entry point: redirects to LoginActivity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.AmparroProject">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Auth: System Login -->
+        <activity
+            android:name=".auth.LoginActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AmparroProject"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Auth: Register / Initiate Protocol -->
+        <activity
+            android:name=".auth.RegisterActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AmparroProject"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Dashboard — Active Reckoning (primary screen) -->
+        <activity
+            android:name=".dashboard.DashboardActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AmparroProject" />
+
+        <!-- Wager Creation screen -->
+        <activity
+            android:name=".wager.WagerActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AmparroProject"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Execution / Failure screen — no history, no escape -->
+        <activity
+            android:name=".execution.ExecutionActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AmparroProject.Execution"
+            android:excludeFromRecents="false" />
+
+        <!-- Sequence Constructor — build the chain -->
+        <activity
+            android:name=".sequence.SequenceConstructorActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AmparroProject"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Active Sequence — execute the chain (no escape) -->
+        <activity
+            android:name=".activesequence.ActiveSequenceActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AmparroProject" />
+
+        <!-- Sequence Victory — completion overlay -->
+        <activity
+            android:name=".activesequence.SequenceVictoryActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AmparroProject" />
+
+        <!-- Consequence Chooser — pick TEXT / AUDIO / SMS -->
+        <activity
+            android:name=".consequence.ConsequenceChooserActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AmparroProject"
+            android:windowSoftInputMode="adjustResize" />
+
+    </application>
+
+</manifest>

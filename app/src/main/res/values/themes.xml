@@ -1,0 +1,33 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme. -->
+    <style name="Base.Theme.AmparroProject" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/color_accent_red</item>
+        <item name="android:windowBackground">@color/color_bg_primary</item>
+        <item name="android:statusBarColor">@color/color_bg_primary</item>
+        <item name="android:navigationBarColor">@color/color_bg_primary</item>
+        <item name="android:fontFamily">monospace</item>
+    </style>
+
+    <style name="Theme.AmparroProject" parent="Base.Theme.AmparroProject" />
+
+    <!-- Custom Button Styles -->
+    <style name="BrutalistButton" parent="Widget.Material3.Button">
+        <item name="android:backgroundTint">@color/color_accent_red</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textStyle">bold</item>
+        <item name="shapeAppearanceOverlay">@style/SharpCorners</item>
+    </style>
+
+    <style name="SharpCorners">
+        <item name="cornerSize">0dp</item>
+    </style>
+
+    <!-- Full-screen overlay theme for ExecutionActivity -->
+    <style name="Theme.AmparroProject.Execution" parent="Theme.AmparroProject">
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowBackground">@color/color_bg_primary</item>
+    </style>
+
+</resources>

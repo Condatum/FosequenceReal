@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="OptionBox">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:background">#0A0A0A</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:textColor">@color/color_text_dim</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">monospace</item>
+    </style>
+
+    <!-- Execution Screen Styles -->
+    <style name="ExecutionConsequenceText">
+        <item name="android:textColor">@color/color_accent_red</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="AcknowledgeButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textColor">@color/color_accent_red</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:letterSpacing">0.1</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="strokeColor">@color/color_accent_red</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="shapeAppearanceOverlay">@style/SharpCorners</item>
+    </style>
+</resources>

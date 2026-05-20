@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Individual task card within the Sequence Constructor task list -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="8dp"
+    android:background="@drawable/bg_task_card"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <!-- Task number + description -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvTaskNumber"
+            android:layout_width="32dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:textColor="@color/color_accent_red"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etTaskDescription"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:fontFamily="monospace"
+            android:hint="@string/seq_hint_task"
+            android:inputType="text"
+            android:textColor="@color/white"
+            android:textColorHint="@color/color_text_dim"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <!-- Time + unit + delete button -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:text="⏱"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/etTimeLimit"
+            android:layout_width="48dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:background="#0D0D0D"
+            android:fontFamily="monospace"
+            android:gravity="center"
+            android:inputType="number"
+            android:padding="8dp"
+            android:text="30"
+            android:textColor="@color/white"
+            android:textSize="13sp" />
+
+        <Spinner
+            android:id="@+id/spinnerTimeUnit"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:layout_marginStart="8dp"
+            android:background="#0D0D0D"
+            android:fontFamily="monospace"
+            android:paddingHorizontal="8dp" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/btnDeleteTask"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:padding="8dp"
+            android:text="✕"
+            android:textColor="@color/color_accent_red"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>

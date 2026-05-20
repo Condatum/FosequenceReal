@@ -1,0 +1,400 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_bg_primary">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="48dp">
+
+        <!-- Top Bar -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/black"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="16dp">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="monospace"
+                    android:text="CONFIGURE\nCONSEQUENCE"
+                    android:textColor="@color/color_accent_red"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:fontFamily="monospace"
+                    android:text="CHOOSE YOUR PUNISHMENT.\nNO MERCY."
+                    android:textColor="@color/color_text_dim"
+                    android:textSize="8sp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/btnCancelConsequence"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:background="@drawable/bg_outline_red"
+                android:fontFamily="monospace"
+                android:gravity="center"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="8dp"
+                android:text="CANCEL"
+                android:textColor="@color/color_accent_red"
+                android:textSize="9sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#1A1A1A" />
+
+        <!-- Type Selection Header -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="24dp"
+            android:fontFamily="monospace"
+            android:text="// SELECT CONSEQUENCE TYPE"
+            android:textColor="@color/color_accent_red"
+            android:textSize="10sp"
+            android:textStyle="bold" />
+
+        <!-- Option 1: TEXT -->
+        <LinearLayout
+            android:id="@+id/btnTypeText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_toggle_selected"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tvTextTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="monospace"
+                android:text="📝  TEXT PENALTY"
+                android:textColor="@color/white"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvTextSubtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="monospace"
+                android:text="DESCRIBE WHAT YOU MUST DO IF YOU FAIL"
+                android:textColor="@color/white"
+                android:textSize="9sp"
+                android:alpha="0.7" />
+        </LinearLayout>
+
+        <!-- Option 2: AUDIO -->
+        <LinearLayout
+            android:id="@+id/btnTypeAudio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_toggle_unselected"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tvAudioTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="monospace"
+                android:text="🔊  AUDIO SHAME"
+                android:textColor="@color/color_text_secondary"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvAudioSubtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="monospace"
+                android:text="PLAYS EMBARRASSING AUDIO AT MAX VOLUME"
+                android:textColor="@color/color_text_dim"
+                android:textSize="9sp" />
+        </LinearLayout>
+
+        <!-- Option 3: SMS -->
+        <LinearLayout
+            android:id="@+id/btnTypeSms"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_toggle_unselected"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tvSmsTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="monospace"
+                android:text="📱  SMS STRIKE"
+                android:textColor="@color/color_text_secondary"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvSmsSubtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="monospace"
+                android:text="SENDS EMBARRASSING SMS ON FAILURE"
+                android:textColor="@color/color_text_dim"
+                android:textSize="9sp" />
+        </LinearLayout>
+
+        <!-- ═══ TEXT CONFIG SECTION ═══ -->
+        <LinearLayout
+            android:id="@+id/sectionTextConfig"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="24dp"
+            android:orientation="vertical"
+            android:visibility="visible">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="monospace"
+                android:text="// DESCRIBE YOUR CONSEQUENCE"
+                android:textColor="@color/color_accent_red"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etTextConsequence"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_outline_red"
+                android:fontFamily="monospace"
+                android:hint="e.g. Post 'I failed basic life skills' on Twitter"
+                android:inputType="textMultiLine"
+                android:minLines="3"
+                android:padding="16dp"
+                android:textColor="@color/white"
+                android:textColorHint="@color/color_text_dim"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <!-- ═══ AUDIO CONFIG SECTION ═══ -->
+        <LinearLayout
+            android:id="@+id/sectionAudioConfig"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="24dp"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="monospace"
+                android:text="// UPLOAD EMBARRASSING AUDIO"
+                android:textColor="@color/color_accent_red"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="monospace"
+                android:text="THIS AUDIO WILL PLAY AT MAXIMUM VOLUME\nWHEN YOU FAIL. CHOOSE WISELY."
+                android:textColor="@color/color_text_dim"
+                android:textSize="8sp" />
+
+            <TextView
+                android:id="@+id/btnPickAudio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_task_card"
+                android:fontFamily="monospace"
+                android:gravity="center"
+                android:padding="16dp"
+                android:text="🎵  SELECT AUDIO FILE"
+                android:textColor="@color/color_text_secondary"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvAudioFileName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="monospace"
+                android:text="NO FILE SELECTED"
+                android:textColor="@color/color_text_dim"
+                android:textSize="10sp"
+                android:gravity="center" />
+        </LinearLayout>
+
+        <!-- ═══ SMS CONFIG SECTION ═══ -->
+        <LinearLayout
+            android:id="@+id/sectionSmsConfig"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="24dp"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="monospace"
+                android:text="// SMS CONFIGURATION"
+                android:textColor="@color/color_accent_red"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="monospace"
+                android:text="ON FAILURE, THIS MESSAGE WILL BE SENT\nIMMEDIATELY. NO TAKE-BACKS."
+                android:textColor="@color/color_text_dim"
+                android:textSize="8sp" />
+
+            <!-- Recipient Number -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:fontFamily="monospace"
+                android:text="RECIPIENT NUMBER"
+                android:textColor="@color/color_text_secondary"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etSmsRecipient"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="#0A0A0A"
+                android:fontFamily="monospace"
+                android:hint="e.g. +63 912 345 6789"
+                android:inputType="phone"
+                android:padding="16dp"
+                android:textColor="@color/white"
+                android:textColorHint="@color/color_text_dim"
+                android:textSize="14sp" />
+
+            <!-- Message -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:fontFamily="monospace"
+                android:text="EMBARRASSING MESSAGE"
+                android:textColor="@color/color_text_secondary"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etSmsMessage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_outline_red"
+                android:fontFamily="monospace"
+                android:hint="e.g. I love you so much, I can't stop thinking about you 💕"
+                android:inputType="textMultiLine"
+                android:minLines="3"
+                android:padding="16dp"
+                android:textColor="@color/white"
+                android:textColorHint="@color/color_text_dim"
+                android:textSize="13sp" />
+
+            <!-- Sender Number (optional) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:fontFamily="monospace"
+                android:text="YOUR NUMBER (OPTIONAL)"
+                android:textColor="@color/color_text_secondary"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etSmsSender"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="#0A0A0A"
+                android:fontFamily="monospace"
+                android:hint="Your phone number (if needed)"
+                android:inputType="phone"
+                android:padding="16dp"
+                android:textColor="@color/white"
+                android:textColorHint="@color/color_text_dim"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <!-- Confirm Button -->
+        <Button
+            android:id="@+id/btnConfirmConsequence"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="32dp"
+            android:backgroundTint="@color/color_accent_red"
+            android:fontFamily="monospace"
+            android:text="CONFIRM CONSEQUENCE →"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:shapeAppearanceOverlay="@style/SharpCorners" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="12dp"
+            android:fontFamily="monospace"
+            android:gravity="center"
+            android:text="THIS CONSEQUENCE WILL TRIGGER AUTOMATICALLY\nIF YOU FAIL. NO UNDO. NO ESCAPE."
+            android:textColor="@color/color_text_dim"
+            android:textSize="8sp" />
+
+    </LinearLayout>
+</ScrollView>

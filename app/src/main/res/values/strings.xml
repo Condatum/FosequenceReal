@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Amparroproject</string>
+
+    <!-- Wager Screen -->
+    <string name="wager_header">COMMIT OR FAIL.</string>
+    <string name="wager_subheader">No excuses. No extensions.</string>
+    <string name="wager_hint_target">WHAT YOU MUST DO</string>
+    <string name="wager_hint_consequence">WHAT YOU WILL LOSE</string>
+    <string name="wager_label_time">TIME LIMIT</string>
+    <string name="wager_time_format">%d MIN</string>
+    <string name="wager_btn_commit">COMMIT</string>
+    <string name="wager_error_target_empty">State your target. No blank commitments.</string>
+    <string name="wager_error_consequence_empty">Name your consequence. Comfort is the enemy.</string>
+    <string name="wager_section_target">// TARGET</string>
+    <string name="wager_section_consequence">// CONSEQUENCE</string>
+    <string name="wager_section_time">// TIME LIMIT</string>
+
+    <!-- Dashboard Screen -->
+    <string name="dashboard_title">RECKONING</string>
+    <string name="dashboard_empty_title">NO ACTIVE WAGERS.</string>
+    <string name="dashboard_empty_subtitle">Your comfort will destroy you.\nTap + to make a commitment.</string>
+    <string name="dashboard_label_at_stake">AT STAKE:</string>
+    <string name="dashboard_fab_desc">New Wager</string>
+
+    <!-- Execution Screen -->
+    <string name="execution_time_expired">TIME EXPIRED.</string>
+    <string name="execution_consequence_executed">CONSEQUENCE EXECUTED.</string>
+    <string name="execution_label_you_lost">YOU JUST LOST:</string>
+    <string name="execution_btn_acknowledge">ACKNOWLEDGE YOUR FAILURE</string>
+    <string name="execution_shame">You had one job.</string>
+
+    <!-- Generic -->
+    <string name="cd_danger_indicator">Danger indicator</string>
+
+    <!-- Auth Screens -->
+    <string name="auth_top_bar_label">AUTH // TERMINAL</string>
+    <string name="auth_sys_id">SYS.ID: 99.42.1A</string>
+    <string name="auth_brand_name">RECKON</string>
+    <string name="auth_brand_tagline">ZERO HOUR PROTOCOL</string>
+
+    <!-- Login -->
+    <string name="auth_header_login">SYSTEM LOGIN</string>
+    <string name="auth_subheader_login">ENTER CREDENTIALS TO ACCESS ACTIVE\nRECKONINGS.</string>
+    <string name="auth_label_username">IDENTIFIER [USERNAME]</string>
+    <string name="auth_label_password">ACCESS CODE [PASSWORD]</string>
+    <string name="auth_hint_username">USER_ID</string>
+    <string name="auth_hint_password">••••••••</string>
+    <string name="auth_btn_login">AUTHORIZE ACCESS</string>
+    <string name="auth_link_register">NO ID? REGISTER FOR A NEW\nRECKONING.</string>
+
+    <!-- Register -->
+    <string name="auth_header_register">INITIATE PROTOCOL</string>
+    <string name="auth_subheader_register">REGISTER TO CREATE IRREVERSIBLE\nWAGERS.</string>
+    <string name="auth_label_email">COMM-LINK [EMAIL]</string>
+    <string name="auth_hint_email">EMAIL@ADDRESS.COM</string>
+    <string name="auth_btn_register">COMMIT TO WAGER</string>
+    <string name="auth_link_login">ALREADY COMMITTED? RETURN TO\nLOGIN.</string>
+
+    <!-- Dashboard Logout -->
+    <string name="auth_btn_logout">LOGOUT</string>
+
+    <!-- Sequence Feature — Dashboard -->
+    <string name="seq_card_title">BATCH SEQUENCE</string>
+    <string name="seq_card_subtitle">CHAIN MULTIPLE TASKS. FAIL ONE, TRIGGER\nMASSIVE CONSEQUENCES.</string>
+    <string name="seq_card_btn">ASSEMBLE CHAIN</string>
+
+    <!-- Sequence Constructor -->
+    <string name="seq_constructor_title">SEQUENCE\nCONSTRUCTOR</string>
+    <string name="seq_constructor_subtitle">CHAIN OBJECTIVES. MULTIPLY\nCONSEQUENCES. NO ESCAPE.</string>
+    <string name="seq_btn_abort_creation">ABORT\nCREATION</string>
+    <string name="seq_type_short_title">SHORT-TERM SPRINT</string>
+    <string name="seq_type_short_subtitle">1–5 HOURS • IMMEDIATE PRESSURE</string>
+    <string name="seq_type_locked_title">LOCKED-IN SIEGE</string>
+    <string name="seq_type_locked_subtitle">1–7 DAYS • UNRELENTING GRIND</string>
+    <string name="seq_label_title">SEQUENCE TITLE</string>
+    <string name="seq_hint_title">e.g. "Finals Week Survival"</string>
+    <string name="seq_label_master_consequence">MASTER CONSEQUENCE (IF CHAIN BREAKS)</string>
+    <string name="seq_hint_consequence">The ONE thing you lose if you fail</string>
+    <string name="seq_consequence_warning">IF YOU FAIL EVEN ONE TASK IN THE CHAIN,\nTHIS CONSEQUENCE TRIGGERS INSTANTLY.</string>
+    <string name="seq_label_penalty_mode">// PENALTY MODE</string>
+    <string name="seq_penalty_distributed">DISTRIBUTED\nPENALTIES</string>
+    <string name="seq_penalty_single">SINGLE\nCATASTROPHE</string>
+    <string name="seq_label_distributed">// DISTRIBUTED PENALTIES</string>
+    <string name="seq_hint_penalty">e.g. "Post embarrassing tweet"</string>
+    <string name="seq_btn_add_penalty">+ ADD PENALTY</string>
+    <string name="seq_label_objectives">// OBJECTIVES [%1$d/%2$d]</string>
+    <string name="seq_hint_task">Task description</string>
+    <string name="seq_btn_add_task">+ ADD NEXT OBJECTIVE</string>
+    <string name="seq_btn_lock">LOCK IN SEQUENCE</string>
+    <string name="seq_lock_warning">ONCE LOCKED, THE CHAIN CANNOT BE\nMODIFIED. THERE IS NO UNDO.</string>
+    <string name="seq_time_format">%d</string>
+
+    <!-- Active Sequence -->
+    <string name="seq_active_title">// ACTIVE SEQUENCE</string>
+    <string name="seq_progress_format">%1$d / %2$d OBJECTIVES</string>
+    <string name="seq_current_objective">// CURRENT OBJECTIVE</string>
+    <string name="seq_chain_status">// CHAIN STATUS</string>
+    <string name="seq_btn_complete">✓  OBJECTIVE COMPLETE</string>
+    <string name="seq_consequence_reminder">CONSEQUENCE IF CHAIN BREAKS:</string>
+    <string name="seq_btn_abort">⚠ ABORT SEQ</string>
+    <string name="seq_timer_remaining">REMAINING</string>
+    <string name="seq_status_cleared">CLEARED</string>
+    <string name="seq_status_active">ACTIVE</string>
+    <string name="seq_status_pending">PENDING</string>
+    <string name="seq_status_failed">FAILED</string>
+    <string name="seq_chain_advancing">CHAIN ADVANCING...</string>
+
+    <!-- Abort Dialog -->
+    <string name="seq_abort_title">⚠ ABORT SEQUENCE?</string>
+    <string name="seq_abort_message">You have completed %1$d/%2$d objectives.\nAborting now triggers your consequence IMMEDIATELY.</string>
+    <string name="seq_abort_confirm">YES, I QUIT</string>
+    <string name="seq_abort_cancel">NO, RESUME CHAIN</string>
+
+    <!-- Victory -->
+    <string name="seq_victory_title">SEQUENCE COMPLETE</string>
+    <string name="seq_victory_stats">%1$d/%2$d OBJECTIVES CLEARED</string>
+    <string name="seq_victory_time">TOTAL TIME: %s</string>
+    <string name="seq_victory_avoided">CONSEQUENCE AVOIDED</string>
+    <string name="seq_victory_tagline">YOU SURVIVED. THIS TIME.</string>
+    <string name="seq_victory_btn">RETURN TO BASE →</string>
+
+    <!-- Sequence lockout -->
+    <string name="seq_lockout_message">SEQUENCE ACTIVE — SINGLE WAGERS LOCKED OUT.</string>
+</resources>

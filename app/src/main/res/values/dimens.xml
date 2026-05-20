@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xxl">48dp</dimen>
+
+    <!-- Typography -->
+    <dimen name="text_xs">10sp</dimen>
+    <dimen name="text_sm">12sp</dimen>
+    <dimen name="text_md">14sp</dimen>
+    <dimen name="text_lg">16sp</dimen>
+    <dimen name="text_xl">20sp</dimen>
+    <dimen name="text_xxl">28sp</dimen>
+    <dimen name="text_huge">48sp</dimen>
+    <dimen name="text_mega">64sp</dimen>
+
+    <!-- Components -->
+    <dimen name="input_height">56dp</dimen>
+    <dimen name="btn_commit_height">72dp</dimen>
+    <dimen name="danger_bar_width">4dp</dimen>
+    <dimen name="corner_radius">4dp</dimen>
+    <dimen name="divider_height">1dp</dimen>
+
+    <!-- Countdown -->
+    <dimen name="countdown_text_size">56sp</dimen>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Individual penalty item in the Sequence Constructor -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="6dp"
+    android:background="@drawable/bg_task_card"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="12dp">
+
+    <EditText
+        android:id="@+id/etPenaltyDescription"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:background="@android:color/transparent"
+        android:fontFamily="monospace"
+        android:hint="@string/seq_hint_penalty"
+        android:inputType="text"
+        android:textColor="@color/white"
+        android:textColorHint="@color/color_text_dim"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/btnDeletePenalty"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="monospace"
+        android:padding="8dp"
+        android:text="✕"
+        android:textColor="@color/color_accent_red"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+</LinearLayout>

@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    activity_execution.xml — The Failure Screen
+    Full-screen black overlay. No escape. No mercy.
+    "TIME EXPIRED. CONSEQUENCE EXECUTED."
+    User must read what they just lost and acknowledge it.
+-->
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/executionRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_bg_primary"
+    android:padding="@dimen/spacing_lg">
+
+    <!-- Top red stripe — execution signal -->
+    <View
+        android:id="@+id/topRedStripe"
+        android:layout_width="match_parent"
+        android:layout_height="6dp"
+        android:background="@color/color_accent_red"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- ── HEADER BLOCK ────────────────────────────────────────────────────── -->
+
+    <!-- "TIME EXPIRED." — massive, red, unapologetic -->
+    <TextView
+        android:id="@+id/tvTimeExpired"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_xxl"
+        android:fontFamily="monospace"
+        android:letterSpacing="0.08"
+        android:text="@string/execution_time_expired"
+        android:textAllCaps="true"
+        android:textColor="@color/color_accent_red"
+        android:textSize="52sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/topRedStripe" />
+
+    <!-- "CONSEQUENCE EXECUTED." — stark white, second line of judgment -->
+    <TextView
+        android:id="@+id/tvConsequenceExecuted"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_sm"
+        android:fontFamily="monospace"
+        android:letterSpacing="0.05"
+        android:text="@string/execution_consequence_executed"
+        android:textAllCaps="true"
+        android:textColor="@color/color_text_primary"
+        android:textSize="22sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTimeExpired" />
+
+    <!-- Full-width red separator line -->
+    <View
+        android:id="@+id/separatorLine"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="@dimen/spacing_xl"
+        android:background="@color/color_accent_red"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvConsequenceExecuted" />
+
+    <!-- ── CONSEQUENCE DETAIL BLOCK ────────────────────────────────────────── -->
+
+    <!-- "YOU JUST LOST:" label -->
+    <TextView
+        android:id="@+id/tvYouLostLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_xl"
+        android:fontFamily="monospace"
+        android:letterSpacing="0.25"
+        android:text="@string/execution_label_you_lost"
+        android:textAllCaps="true"
+        android:textColor="@color/color_text_secondary"
+        android:textSize="11sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/separatorLine" />
+
+    <!-- ProgressBar — shown while loading wager from DB -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:indeterminateTint="@color/color_accent_red"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvYouLostLabel" />
+
+    <!-- The actual consequence text — red, bold, monospaced, in your face -->
+    <TextView
+        android:id="@+id/tvConsequenceValue"
+        style="@style/ExecutionConsequenceText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_md"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvYouLostLabel"
+        tools:text="Post the most embarrassing photo on your Instagram story for 24 hours." />
+
+    <!-- Failed target — dimmer, secondary info -->
+    <TextView
+        android:id="@+id/tvFailedTarget"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_xl"
+        android:fontFamily="monospace"
+        android:textColor="@color/color_text_dim"
+        android:textSize="12sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvConsequenceValue"
+        tools:text="You failed to: Finish the investor pitch deck" />
+
+    <!-- Shame subtext -->
+    <TextView
+        android:id="@+id/tvShame"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_md"
+        android:fontFamily="monospace"
+        android:text="@string/execution_shame"
+        android:textColor="@color/color_text_dim"
+        android:textSize="11sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvFailedTarget" />
+
+    <!-- ── BOTTOM STRIPE ────────────────────────────────────────────────────── -->
+    <View
+        android:id="@+id/bottomRedStripe"
+        android:layout_width="match_parent"
+        android:layout_height="6dp"
+        android:background="@color/color_accent_red"
+        app:layout_constraintBottom_toTopOf="@id/btnAcknowledge"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- ── ACKNOWLEDGE BUTTON ────────────────────────────────────────────────── -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAcknowledge"
+        style="@style/AcknowledgeButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/spacing_xl"
+        android:text="@string/execution_btn_acknowledge"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
